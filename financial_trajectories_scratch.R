@@ -7,7 +7,7 @@
 library(tidyverse)
 library(haven)
 library(ggalluvial)
-library(brms)
+library(brms) 
 
 # ---- 0. Load + check -----------------------------------------
 d_raw <- read_dta("AMP3_WORKING.dta")   # or read_sav("AMP3_WORKING.sav")
